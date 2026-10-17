@@ -4,7 +4,7 @@
   <a href="https://ozkurt.dev/">
     <img src="https://img.shields.io/badge/Website-ozkurt.dev-007ACC?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
   </a>
-  <a href="https://linkedin.com/in/ozkurtomer">
+  <a href="https://linkedin.com/in/omerozkurt">
     <img src="https://img.shields.io/badge/LinkedIn-Ömer%20Özkurt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:ozkurtomer@outlook.com">
