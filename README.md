@@ -23,9 +23,9 @@
 <td width="50%" valign="top">
 
 ### 📡 [tech-debt-radar](https://github.com/ozkurtomer/tech-debt-radar)
-<a href="https://github.com/ozkurtomer/tech-debt-radar"><img src="https://raw.githubusercontent.com/ozkurtomer/tech-debt-radar/main/docs/assets/demo.gif" alt="tech-debt-radar demo" width="100%"></a>
+<a href="https://ozkurtomer.github.io/tech-debt-radar/"><img src="https://raw.githubusercontent.com/ozkurtomer/tech-debt-radar/main/docs/assets/demo.gif" alt="tech-debt-radar demo" width="100%"></a>
 
-Ranks every TODO / FIXME / HACK by real risk using git history and turns them into an action plan. Claude Code skill, GitHub Action with SARIF, HTML reports and trends.
+Ranks every TODO / FIXME / HACK by real risk using git history and turns them into an action plan. Claude Code skill, GitHub Action with SARIF, HTML reports and trends. **[Website →](https://ozkurtomer.github.io/tech-debt-radar/)**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-skill-D97757?style=flat-square) [![Stars](https://img.shields.io/github/stars/ozkurtomer/tech-debt-radar?style=flat-square&color=f5b942)](https://github.com/ozkurtomer/tech-debt-radar/stargazers)
 
@@ -33,9 +33,9 @@ Ranks every TODO / FIXME / HACK by real risk using git history and turns them in
 <td width="50%" valign="top">
 
 ### 🧩 [patterncraft](https://github.com/ozkurtomer/patterncraft)
-<a href="https://github.com/ozkurtomer/patterncraft"><img src="https://raw.githubusercontent.com/ozkurtomer/patterncraft/main/docs/demo.gif" alt="patterncraft demo" width="100%"></a>
+<a href="https://ozkurtomer.github.io/patterncraft/"><img src="https://raw.githubusercontent.com/ozkurtomer/patterncraft/main/docs/demo.gif" alt="patterncraft demo" width="100%"></a>
 
-Adapts your own code patterns to any project and keeps fixing until the build passes. CLI, MCP server and Claude Code plugin. `npx @ozkurtomer/patterncraft`
+Adapts your own code patterns to any project and keeps fixing until the build passes. CLI, MCP server and Claude Code plugin. `npx @ozkurtomer/patterncraft` **[Website →](https://ozkurtomer.github.io/patterncraft/)**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-server-6E56CF?style=flat-square) [![npm](https://img.shields.io/npm/v/@ozkurtomer/patterncraft?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@ozkurtomer/patterncraft)
 
@@ -55,11 +55,11 @@ Turns a C# codebase into an interactive 3D city: classes are buildings, namespac
 <td width="50%" valign="top">
 
 ### ⚡ [modeswitch](https://github.com/ozkurtomer/modeswitch)
-<a href="https://github.com/ozkurtomer/modeswitch"><img src="https://raw.githubusercontent.com/ozkurtomer/modeswitch/main/assets/demo.gif" alt="modeswitch demo" width="100%"></a>
+<a href="https://ozkurtomer.github.io/modeswitch/"><img src="https://raw.githubusercontent.com/ozkurtomer/modeswitch/main/assets/demo.gif" alt="modeswitch demo" width="100%"></a>
 
-One command to switch your Mac between work, focus, meeting and chill modes, with a real undo.
+One command to switch your whole desktop between work, focus, meeting and chill modes, with a real undo. macOS, Linux and Windows. **[Website →](https://ozkurtomer.github.io/modeswitch/)**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) [![Release](https://img.shields.io/github/v/release/ozkurtomer/modeswitch?style=flat-square)](https://github.com/ozkurtomer/modeswitch/releases/latest)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Cross-platform](https://img.shields.io/badge/macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-555555?style=flat-square) [![Release](https://img.shields.io/github/v/release/ozkurtomer/modeswitch?style=flat-square)](https://github.com/ozkurtomer/modeswitch/releases/latest)
 
 </td>
 </tr>
@@ -91,7 +91,7 @@ Self-hosted employee pulse surveys: one-click answers from email, eNPS, early-wa
 ### 🎮 [SysMon](https://github.com/ozkurtomer/sysmon)
 <a href="https://ozkurtomer.github.io/sysmon/"><img src="https://raw.githubusercontent.com/ozkurtomer/sysmon/main/assets/demo-en-dark.gif" alt="SysMon demo" width="60%"></a>
 
-Your Mac's vitals as a game HUD in the menu bar. Your heaviest apps are the enemies. `brew install --cask` ready.
+Your Mac's vitals as a game HUD in the menu bar. Your heaviest apps are the enemies. `brew install --cask` ready. **[Website →](https://ozkurtomer.github.io/sysmon/)**
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white) [![Release](https://img.shields.io/github/v/release/ozkurtomer/sysmon?style=flat-square)](https://github.com/ozkurtomer/sysmon/releases/latest)
 
@@ -101,7 +101,7 @@ Your Mac's vitals as a game HUD in the menu bar. Your heaviest apps are the enem
 ### 🖥️ [Open Remote Desktop](https://github.com/ozkurtomer/open-remote-desktop)
 <a href="https://ozkurtomer.github.io/open-remote-desktop/"><img src="https://raw.githubusercontent.com/ozkurtomer/open-remote-desktop/main/docs/demo.gif" alt="Open Remote Desktop demo" width="100%"></a>
 
-Reach your own computer from any browser. No account, no third-party relay: WebRTC, Cloudflare Tunnel or Tailscale.
+Reach your own computer from any browser. No account, no third-party relay: WebRTC, Cloudflare Tunnel or Tailscale. **[Website →](https://ozkurtomer.github.io/open-remote-desktop/)**
 
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
