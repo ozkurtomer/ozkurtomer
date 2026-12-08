@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="GitHub stats">
+<style>
+.title{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#58a6ff}
+.label{font:400 14px 'Segoe UI',Ubuntu,sans-serif;fill:#c9d1d9}
+.value{font:700 14px 'Segoe UI',Ubuntu,sans-serif;fill:#c9d1d9}
+.row{opacity:0;animation:fade .6s ease-in-out forwards}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+</style>
+<rect x=".5" y=".5" rx="10" width="399" height="219" fill="#0d1117" stroke="#30363d"/>
+<text x="25" y="38" class="title">Ömer's open source in numbers</text>
+<g class="row" style="animation-delay:0.00s" transform="translate(25,68)"><text class="label">⭐  Total stars</text><text class="value" x="370" text-anchor="end">14</text></g><g class="row" style="animation-delay:0.15s" transform="translate(25,98)"><text class="label">📦  Public projects</text><text class="value" x="370" text-anchor="end">23</text></g><g class="row" style="animation-delay:0.30s" transform="translate(25,128)"><text class="label">🍴  Forks</text><text class="value" x="370" text-anchor="end">0</text></g><g class="row" style="animation-delay:0.45s" transform="translate(25,158)"><text class="label">👥  Followers</text><text class="value" x="370" text-anchor="end">114</text></g><g class="row" style="animation-delay:0.60s" transform="translate(25,188)"><text class="label">🔥  Contributions (last year)</text><text class="value" x="370" text-anchor="end">382</text></g>
+</svg>
