@@ -63,7 +63,9 @@ LANG_COLORS = {"C#": "#178600", "TypeScript": "#3178c6", "Python": "#3572A5", "G
 
 def stats_svg(d, t):
     rows = [("⭐", "Total stars", d["stars"]), ("📦", "Public projects", d["repos"]),
-            ("🍴", "Forks", d["forks"]), ("👥", "Followers", d["followers"])]
+            ("👥", "Followers", d["followers"])]
+    if d["forks"]:
+        rows.insert(2, ("🍴", "Forks", d["forks"]))
     if d["contrib"] is not None:
         rows.append(("🔥", "Contributions (last year)", d["contrib"]))
     h = 70 + 30 * len(rows)

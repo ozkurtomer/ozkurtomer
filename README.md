@@ -67,7 +67,7 @@ One command to switch your Mac between work, focus, meeting and chill modes, wit
 <td width="50%" valign="top">
 
 ### ⛽ [depo-dolu](https://github.com/ozkurtomer/depo-dolu)
-<a href="https://ozkurtomer.github.io/depo-dolu/"><img src="https://raw.githubusercontent.com/ozkurtomer/depo-dolu/main/docs/demo.gif" alt="depo-dolu demo" width="100%"></a>
+<a href="https://ozkurtomer.github.io/depo-dolu/"><img src="https://raw.githubusercontent.com/ozkurtomer/depo-dolu/main/docs/social-preview.png" alt="depo-dolu" width="100%"></a>
 
 Fuel prices for all 81 provinces of Türkiye: web app, open JSON API, Telegram alerts, browser extension. **[Try it →](https://ozkurtomer.github.io/depo-dolu/)**
 
