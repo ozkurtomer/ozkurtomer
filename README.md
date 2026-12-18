@@ -1,19 +1,18 @@
-# Ömer Özkurt
+<a href="https://ozkurt.dev/">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/editor-mobile.svg">
+    <img src="assets/editor.svg" width="100%" alt="Ömer Özkurt · Software Manager and full-stack developer · GitHub activity over the past year, including anonymized private contributions">
+  </picture>
+</a>
 
-**Software Manager at TSKB · Full-stack developer · Bursa, Türkiye**
+<p align="center">
+  <a href="https://ozkurt.dev/"><b>Portfolio ↗</b></a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/omerozkurt">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://dev.to/omerozkurt">DEV</a> &nbsp; · &nbsp;
+  <a href="mailto:ozkurtomer@outlook.com">Email</a>
+</p>
 
-I build .NET and Angular applications at Türkiye Sınai Kalkınma Bankası. My open-source work focuses on developer tools, from [ranking technical debt](https://github.com/ozkurtomer/tech-debt-radar) to [teaching coding agents the patterns in your codebase](https://github.com/ozkurtomer/patterncraft).
-
-[ozkurt.dev](https://ozkurt.dev/) · [LinkedIn](https://linkedin.com/in/omerozkurt) · [DEV](https://dev.to/omerozkurt) · [Email](mailto:ozkurtomer@outlook.com)
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
-  <img src="assets/snake-light.svg" alt="A snake traces the past year of GitHub contributions, including anonymized private activity" width="100%">
-</picture>
-
-<sub>Each square represents one day. Private contributions count toward the total. Repository names and commit details stay private. [Updated daily](https://github.com/ozkurtomer/ozkurtomer/actions/workflows/profile.yml).</sub>
+I’m **Ömer Özkurt**, a software manager and full-stack developer at **Türkiye Sınai Kalkınma Bankası (TSKB)** in Bursa. I build .NET and Angular applications at work. My open-source projects help developers [prioritize technical debt](https://github.com/ozkurtomer/tech-debt-radar), [teach coding agents project conventions](https://github.com/ozkurtomer/patterncraft) and [explore C# code in 3D](https://github.com/ozkurtomer/CodeTown).
 
 ## Selected projects
 
@@ -126,3 +125,5 @@ Control your computer from a browser over WebRTC, with Cloudflare Tunnel or Tail
     <img src="assets/langs-light.svg" alt="Most used languages" width="49%">
   </picture>
 </p>
+
+<sub>The [profile editor](https://github.com/ozkurtomer/ozkurtomer/blob/main/scripts/editor.py) refreshes [daily](https://github.com/ozkurtomer/ozkurtomer/actions/workflows/profile.yml). Each square represents one day. Private activity is included in the total without repository names or commit details.</sub>

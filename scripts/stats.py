@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generates assets/stats-{dark,light}.svg and assets/langs-{dark,light}.svg from the GitHub API.
+"""Generates the profile editor, activity calendar and open-source cards from the GitHub API.
 
 Runs in GitHub Actions (see .github/workflows/profile.yml), so the profile never depends on a
 third-party stats service that can rate-limit or go down.
 """
 import json, os, urllib.request
-import xml.etree.ElementTree as ET
+from editor import editor
 from pathlib import Path
 from html import escape
 
@@ -49,7 +49,7 @@ def collect():
           restrictedContributionsCount
           contributionCalendar {
             totalContributions
-            weeks { contributionDays { weekday contributionCount } }
+            weeks { contributionDays { date weekday contributionCount contributionLevel } }
           }
         }
       }
@@ -122,46 +122,12 @@ def langs_svg(d, t):
 </svg>'''
 
 
-def activity_svg(source, activity, theme):
-    # Both API requests use GitHub's calendar. Restricted counts are already
-    # included in the daily totals, so never add them a second time.
-    calendar = activity["contributionCalendar"]
-    days = [(week, day["weekday"], day["contributionCount"])
-            for week, item in enumerate(calendar["weeks"])
-            for day in item["contributionDays"]]
-    active = {(x, y) for x, y, count in days if count}
-    root = ET.fromstring(source)
-    cells = {(int(r.get("x")) // 16, int(r.get("y")) // 16)
-             for r in root.findall(".//{*}rect")
-             if r.get("class", "").startswith("c ")}
-    if not days or active != cells:
-        raise ValueError("Snake cells differ from the GitHub calendar")
-    total = calendar["totalContributions"]
-    private = activity["restrictedContributionsCount"]
-    if sum(count for _, _, count in days) != total or not 0 <= private <= total:
-        raise ValueError("Inconsistent GitHub contribution totals")
-
-    x, y, width, height = map(int, root.get("viewBox").split())
-    source = source.replace(root.get("viewBox"), f"{x} {y-76} {width} {height+76}", 1)
-    source = source.replace(f'height="{height}"', f'height="{height+76}"', 1)
-    metrics = [(total, "Contributions"), (private, "Of which private"), (len(active), "Active days")]
-    header = [f'<g font-family="system-ui,sans-serif" fill="{theme["text"]}">']
-    for i, (number, label) in enumerate(metrics):
-        left = i * width // 3 + 4
-        header.append(f'<text x="{left}" y="-66" font-size="32" font-weight="700">{number:,}</text>'
-                      f'<text x="{left}" y="-41" font-size="16" fill="{theme["muted"]}">{label}</text>')
-        if i:
-            header.append(f'<path d="M{left-26} -90v50" stroke="{theme["border"]}"/>')
-    header.append('</g><style>@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>')
-    return source.replace("</svg>", "".join(header) + "</svg>")
-
-
 if __name__ == "__main__":
     data = collect()
 
     os.makedirs(OUT, exist_ok=True)
+    for compact, filename in [(False, "editor.svg"), (True, "editor-mobile.svg")]:
+        Path(OUT, filename).write_text(editor(data["activity"], compact), encoding="utf-8")
     for name, t in THEMES.items():
-        source = Path("dist", f"snake-{name}.svg").read_text()
-        Path(OUT, f"snake-{name}.svg").write_text(activity_svg(source, data["activity"], t))
         open(os.path.join(OUT, f"stats-{name}.svg"), "w").write(stats_svg(data, t))
         open(os.path.join(OUT, f"langs-{name}.svg"), "w").write(langs_svg(data, t))
