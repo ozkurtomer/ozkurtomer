@@ -8,5 +8,5 @@
 </style>
 <rect x=".5" y=".5" rx="10" width="399" height="249" fill="#ffffff" stroke="#d0d7de"/>
 <text x="25" y="38" class="title">Public GitHub stats</text>
-<g class="row" style="animation-delay:0.00s" transform="translate(25,88)"><text class="label">⭐  Total stars</text><text class="value" x="370" text-anchor="end">14</text></g><g class="row" style="animation-delay:0.15s" transform="translate(25,128)"><text class="label">📦  Public projects</text><text class="value" x="370" text-anchor="end">23</text></g><g class="row" style="animation-delay:0.30s" transform="translate(25,168)"><text class="label">👥  Followers</text><text class="value" x="370" text-anchor="end">122</text></g>
+<g class="row" style="animation-delay:0.00s" transform="translate(25,88)"><text class="label">⭐  Total stars</text><text class="value" x="370" text-anchor="end">14</text></g><g class="row" style="animation-delay:0.15s" transform="translate(25,128)"><text class="label">📦  Public projects</text><text class="value" x="370" text-anchor="end">23</text></g><g class="row" style="animation-delay:0.30s" transform="translate(25,168)"><text class="label">👥  Followers</text><text class="value" x="370" text-anchor="end">123</text></g>
 </svg>
